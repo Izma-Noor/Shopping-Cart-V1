@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Shopping Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛒 Shopping Cart</h1>
+
+        <div class="product">
+
+            <h2>Headphones</h2>
+
+            <p>Price: Rs. 3000</p>
+
+            <button onclick="addToCart('Headphones',3000)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <div class="product">
+
+            <h2>Keyboard</h2>
+
+            <p>Price: Rs. 2000</p>
+
+            <button onclick="addToCart('Keyboard',2000)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <div class="product">
+
+            <h2>Mouse</h2>
+
+            <p>Price: Rs. 1500</p>
+
+            <button onclick="addToCart('Mouse',1500)">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <h2>Cart</h2>
+
+        <ul id="cartList"></ul>
+
+        <h2 id="total">
+    Total: Rs. 0
+</h2>
+<button onclick="clearCart()">
+    Clear Cart
+</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
